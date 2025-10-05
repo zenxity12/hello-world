@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Launch ParadeWeatherApp",
+      "request": "launch",
+      "mainClass": "com.spaceapps.parade.ParadeWeatherApp",
+      "cwd": "${workspaceFolder}/parade-weather",
+      "console": "integratedTerminal",
+      "env": {
+        "PORT": "8080"
+      }
+    }
+  ]
+}
