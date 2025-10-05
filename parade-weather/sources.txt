@@ -1,0 +1,8 @@
+src/main/java/com/spaceapps/parade/api/LikelihoodHandler.java
+src/main/java/com/spaceapps/parade/api/StaticFileHandler.java
+src/main/java/com/spaceapps/parade/api/GeocodeProxyHandler.java
+src/main/java/com/spaceapps/parade/ParadeWeatherApp.java
+src/main/java/com/spaceapps/parade/service/LikelihoodService.java
+src/main/java/com/spaceapps/parade/service/client/OpenMeteoClient.java
+src/main/java/com/spaceapps/parade/model/LikelihoodRequest.java
+src/main/java/com/spaceapps/parade/model/LikelihoodResponse.java

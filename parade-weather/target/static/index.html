@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Will It Rain On My Parade?</title>
+  <link rel="stylesheet" href="/assets/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Will It Rain On My Parade?</h1>
+    <p>Personalized likelihoods of adverse weather for your outdoor plans.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="controls">
+        <div class="field">
+          <label for="place">Location</label>
+          <input id="place" placeholder="Search a place..." />
+          <div id="suggestions" class="suggestions"></div>
+        </div>
+        <div class="field">
+          <label for="date">Date</label>
+          <input id="date" type="date" />
+        </div>
+        <div class="field">
+          <label for="unit">Units</label>
+          <select id="unit">
+            <option value="metric">Metric (°C, km/h)</option>
+            <option value="imperial">Imperial (°F, mph)</option>
+          </select>
+        </div>
+        <button id="go">Check</button>
+      </div>
+
+      <div id="map" class="map"></div>
+
+      <div id="results" class="results hidden">
+        <h2>Likelihoods</h2>
+        <div id="bars" class="bars"></div>
+        <div id="notes" class="notes"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Powered by Open‑Meteo and OpenStreetMap • NASA Space Apps Challenge</span>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script type="module" src="/assets/app.js"></script>
+</body>
+</html>
